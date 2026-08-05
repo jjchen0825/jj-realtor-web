@@ -1,0 +1,20 @@
+# 課程教材（第三方授權），僅在本機練習，不進版控、不公開
+booking-system/
+
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+.env
+.env.local
+.env.*.local
+
+# 預約系統的執行期資料（含客戶個資，不進版控）
+booking-system/data/appointments.json
+booking-system/data/outbox/
+
+.DS_Store
+Thumbs.db
+npm-debug.log*
